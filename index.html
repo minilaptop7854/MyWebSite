@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="汐桶大神个人网站 —— 资源分享与个人感悟" />
+  <title></title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ 顶部细导航（仿原站） ============ -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <!-- 站点 Logo：替换成你自己的站名 -->
+      <a class="brand" href="#">
+        <span></span>
+      </a>
+      <!-- 导航菜单：按需增删 -->
+      <nav class="nav" aria-label="主导航">
+        <a class="active" href="#">首页</a>
+        <a href="#">资源分享</a>
+        <a href="#">软件下载</a>
+        <a href="#">技术教程</a>
+        <a href="#">影音娱乐</a>
+        <a href="#">关于我</a>
+      </nav>
+      <div class="topbar-tools">
+        <button class="search" type="button" aria-label="搜索">⌕</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ 首屏大图 ============ -->
+  <section class="hero">
+    <div class="hero-inner">
+      <h1>汐桶大神个人网站</h1>
+      <p class="hero-sub">一个分享资源与个人感悟的地方</p>
+    </div>
+    <!-- 右侧竖排悬浮按钮 -->
+    <div class="hero-float" aria-hidden="true">
+      <a href="#" class="dot dot-blue">●</a>
+      <a href="#" class="dot dot-dark">●</a>
+      <a href="#" class="dot dot-gray">●</a>
+      <a href="#" class="dot dot-help">?</a>
+    </div>
+    <a class="scroll-down" href="#main" aria-label="向下浏览">⌄</a>
+  </section>
+
+  <!-- ============ 主体：左文章 + 右侧栏 ============ -->
+  <main id="main" class="layout">
+
+    <!-- ---------- 左侧主栏 ---------- -->
+    <div class="main-col">
+
+      <!-- 顶部推荐横幅（占位图，可换成 <img>） -->
+      <div class="banner">
+        <div class="banner-bar">
+          <span class="bar-dot"></span><span class="bar-dot"></span><span class="bar-dot"></span>
+          <span class="bar-tab">网址导航 · 常用网站收藏</span>
+        </div>
+        <div class="banner-body">
+          <div class="banner-tiles">
+            <span class="tile t1">资源站</span><span class="tile t2">工具箱</span>
+            <span class="tile t3">软件库</span><span class="tile t4">影音</span>
+            <span class="tile t5">教程</span><span class="tile t6">博客</span>
+            <span class="tile t7">云盘</span><span class="tile t8">书签</span>
+          </div>
+          <div class="banner-side">
+            <strong>汐桶大神个人网站网址导航</strong>
+            <small>收集好用的网站与工具</small>
+            <span class="banner-btn">进入导航 →</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 热门推荐 -->
+      <section class="hot">
+        <h2 class="hot-title"><span>热门推荐</span></h2>
+        <a class="hot-item" href="#">
+          <span class="hot-thumb">推荐<br />配图</span>
+          <span class="hot-text">
+            <strong>推荐文章标题 —— 这里写最想让别人看到的内容</strong>
+            <small>简短介绍这篇文章讲了什么，吸引读者点击阅读全文。</small>
+          </span>
+        </a>
+      </section>
+
+      <!-- 文章列表 -->
+      <section class="posts">
+        <article class="post">
+          <a class="post-thumb thumb-a" href="#">软件</a>
+          <div class="post-body">
+            <h2><a href="#">文章标题一 —— 写清楚主题，让人一眼知道讲什么</a></h2>
+            <p>这里是文章摘要，用一两句话概括内容要点。可以包含适用场景、主要功能或使用心得，控制在两行左右最合适。</p>
+            <div class="post-meta"><span>📅 2026-12-18</span><span>📁 资源分享</span><span>👁 1,234</span></div>
+          </div>
+        </article>
+
+        <article class="post">
+          <a class="post-thumb thumb-b" href="#">教程</a>
+          <div class="post-body">
+            <h2><a href="#">文章标题二 —— 实用教程类内容示例</a></h2>
+            <p>这里是文章摘要，用一两句话概括内容要点。描述解决的具体问题，让读者判断这篇值不值得点开。</p>
+            <div class="post-meta"><span>📅 2026-12-17</span><span>📁 技术教程</span><span>👁 986</span></div>
+          </div>
+        </article>
+
+        <article class="post">
+          <a class="post-thumb thumb-c" href="#">影音</a>
+          <div class="post-body">
+            <h2><a href="#">文章标题三 —— 影音娱乐分享示例</a></h2>
+            <p>这里是文章摘要，简单说明推荐理由、资源格式或观看体验，保持简洁清晰。</p>
+            <div class="post-meta"><span>📅 2026-12-16</span><span>📁 影音娱乐</span><span>👁 2,105</span></div>
+          </div>
+        </article>
+
+        <article class="post">
+          <a class="post-thumb thumb-d" href="#">随笔</a>
+          <div class="post-body">
+            <h2><a href="#">文章标题四 —— 个人感悟与生活记录</a></h2>
+            <p>这里是文章摘要，记下当时的想法和心情，让文字成为时间的刻度。</p>
+            <div class="post-meta"><span>📅 2026-12-15</span><span>📁 生活随笔</span><span>👁 768</span></div>
+          </div>
+        </article>
+
+        <article class="post">
+          <a class="post-thumb thumb-e" href="#">工具</a>
+          <div class="post-body">
+            <h2><a href="#">文章标题五 —— 好用工具推荐</a></h2>
+            <p>这里是文章摘要，介绍工具的核心功能和适用场景，帮读者快速判断是否适合自己。</p>
+            <div class="post-meta"><span>📅 2026-12-14</span><span>📁 软件下载</span><span>👁 1,560</span></div>
+          </div>
+        </article>
+
+        <article class="post">
+          <a class="post-thumb thumb-f" href="#">记录</a>
+          <div class="post-body">
+            <h2><a href="#">文章标题六 —— 站点更新与记录</a></h2>
+            <p>这里是文章摘要，记录站点近期的变化、计划或一些碎碎念。</p>
+            <div class="post-meta"><span>📅 2026-12-13</span><span>📁 站点公告</span><span>👁 432</span></div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 分页 -->
+      <nav class="pagination" aria-label="分页">
+        <a class="page active" href="index.html">1</a>
+      </nav>
+    </div>
+
+    <!-- ---------- 右侧栏 ---------- -->
+    <aside class="sidebar">
+
+      <!-- 个人资料卡 -->
+      <section class="widget profile">
+        <div class="profile-top">
+          <div class="profile-avatar">头像</div>
+          <div class="profile-info">
+            <strong>汐桶大神个人网站</strong>
+            <span>分享资源，也记录生活</span>
+          </div>
+        </div>
+        <div class="profile-stats">
+          <div><strong>10</strong><span>文章</span></div>
+          <div><strong>30</strong><span>评论</span></div>
+          <div><strong>0</strong><span>访客</span></div>
+        </div>
+      </section>
+
+      <!-- 最新文章 -->
+      <section class="widget">
+        <h3 class="widget-title">最新文章</h3>
+        <ul class="link-list">
+          <li><a href="#">➤ 最新发布的文章标题一</a></li>
+          <li><a href="#">➤ 最新发布的文章标题二</a></li>
+          <li><a href="#">➤ 最新发布的文章标题三</a></li>
+          <li><a href="#">➤ 最新发布的文章标题四</a></li>
+          <li><a href="#">➤ 最新发布的文章标题五</a></li>
+        </ul>
+      </section>
+
+      <!-- 分类目录（彩色条） -->
+      <section class="widget">
+        <h3 class="widget-title">分类目录</h3>
+        <ul class="cat-list">
+          <li><span>资源分享</span><i><b class="c1" style="--w: 78%"></b></i><em>78%</em></li>
+          <li><span>软件下载</span><i><b class="c2" style="--w: 62%"></b></i><em>62%</em></li>
+          <li><span>技术教程</span><i><b class="c3" style="--w: 45%"></b></i><em>45%</em></li>
+          <li><span>影音娱乐</span><i><b class="c4" style="--w: 30%"></b></i><em>30%</em></li>
+          <li><span>生活随笔</span><i><b class="c5" style="--w: 18%"></b></i><em>18%</em></li>
+        </ul>
+      </section>
+
+      <!-- 标签云 -->
+      <section class="widget">
+        <h3 class="widget-title">标签云</h3>
+        <div class="tags">
+          <a href="#">资源</a><a href="#">软件</a><a href="#">教程</a>
+          <a href="#">效率工具</a><a href="#">影音</a><a href="#">生活</a>
+          <a href="#">随笔</a><a href="#">分享</a><a href="#">记录</a>
+        </div>
+      </section>
+
+      <!-- 友情链接 -->
+      <section class="widget">
+        <h3 class="widget-title">友情链接</h3>
+        <div class="friend-links">
+          <a href="#">汐</a>
+          <a href="#">汐桶大神个人网站工具站</a>
+        </div>
+         <div class="friend-links">
+          <a href="https://www.yiyoujiang.cn">依</a>
+          <a href="https://www.yiyoujiang.cn">依优站</a>
+        </div>
+        <div class="friend-links">
+          <a href="https://space.bilibili.com/646393150?spm_id_from=333.1387.0.0">哔</a>
+          <a href="https://space.bilibili.com/646393150?spm_id_from=333.1387.0.0">哔哩哔哩</a>
+        </div>
+         <div class="friend-links">
+          <a href="#">依</a>
+          <a href="https://www.yiyoujiang.cn">依优站</a>
+        </div>
+      </section>
+    </aside>
+  </main>
+
+  <!-- ============ 页脚 ============ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>© 2026 汐桶大神个人网站|　保留所有权利　|　站点地图　|　RSS 订阅</p>
+      <div class="badges">
+        <span>WordPress</span><span>HTML5</span><span>CSS3</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
