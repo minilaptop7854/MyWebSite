@@ -87,7 +87,7 @@ button { font-family: inherit; cursor: pointer; }
 .hero {
   position: relative;
   height: 360px;
-  background: #1b2a5e url('assets/A_dreamy_anime_style_website_h_2026-12-18T13-22-17.png') center 42% / cover no-repeat;
+  background: #1b2a5e url('assets/background.png') center 42% / cover no-repeat;
 }
 .hero::after {
   content: "";
