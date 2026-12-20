@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>汐桶大神下载站</title>
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/main.css">
+    <script>
+        var isIE = /MSIE|Trident/.test(window.navigator.userAgent);
+
+        if (isIE) {
+            window.location.href = "Internet Explorer.html";
+        }
+    </script>
+    <style>
+        .modal {
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background-color: white;
+            background-image: url('background.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            text-align: center;
+            max-width: 400px;
+            width: 90%;
+        }
+
+        .modal-content h2 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+
+        .modal-content p {
+            color: #666;
+            margin-bottom: 20px;
+            font-size: 16px;
+        }
+
+        .confirm-button {
+            background-color: white;
+            color: black;
+            border: 2px solid white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .confirm-button:hover {
+            background-color: #f0f0f0;
+            color: black;
+            border-color: white;
+        }
+        
+        .navbar {
+            background-color: transparent;
+            padding: 10px 0;
+            border-bottom: none;
+        }
+        
+        .nav-list {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+            gap: 30px;
+        }
+        
+        .nav-item {
+            margin: 0;
+        }
+        
+        .nav-link {
+            text-decoration: none;
+            color: #fff;
+            font-size: 16px;
+            font-weight: 500;
+            padding: 8px 16px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+        }
+        
+        .nav-link:hover {
+            background-color: #297bd9;
+            color: white;
+        }
+        
+        @media (max-width: 768px) {
+            .nav-list {
+                gap: 10px;
+                flex-wrap: wrap;
+            }
+            
+            .nav-link {
+                font-size: 14px;
+                padding: 6px 12px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .nav-list {
+                gap: 5px;
+            }
+            
+            .nav-link {
+                font-size: 12px;
+                padding: 4px 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <ul class="nav-list">
+            <li class="nav-item"><a href="/index.html" class="nav-link">首页</a></li>
+            <li class="nav-item"><a href="/archives.html" class="nav-link">文章</a></li>
+            <li class="nav-item"><a href="/xiazai.html" class="nav-link">下载</a></li>
+            <li class="nav-item"><a href="/about.html" class="nav-link">关于</a></li>
+            <!--<li class="nav-item"><a href="javascript:void(0)" class="nav-link" onclick="openBackToPast()">回到过去</a></li>-->
+        </ul>
+    </nav>
+    <div class="main-content" style="text-align: center; padding: 20px 20px;">
+        <h1 style="font-size: 30px; margin-bottom: 20px;">汐桶大神下载站</h1>
+        <h2 style="font-size: 20px;"></h2>
+        <p style="font-size: 20px;">MS-DOS 7.10<a href="/sources/msdos71.ISO" target="_blank" style="color: #007bff; text-decoration: underline;">点击这里下载</a></p>
+    </div>
+    <div class="footer">
+        <div class="footer-content">
+            <div class="footer-row">
+                <div class="footer-row">
+                <img src="/tingshuxiansheng.ico" alt="听书先生个人博客" class="footer-icon">
+                <a href="https://tingshuxiansheng.cn/" target="_blank" class="footer-link">听书先生个人博客</a>
+            </div>
+            <div class="footer-row">
+                <img src="https://21675261.s21i.faiusr.com/5/ABUIABAFGAAgh_zXmwYo8PKDqwMwIDgg.ico" alt="IT豪哥" class="footer-icon">
+                <a href="https://www.ithaoge.cn" target="_blank" class="footer-link black">IT豪哥</a>
+                </div>
+            <div class="footer-row">
+                <a href="bilibili.jpg" target="_blank"><img src="https://space.bilibili.com/favicon.ico" alt="哔哩哔哩" class="footer-icon"></a>
+                <span class="bili-preview">
+                    <a href="https://space.bilibili.com/646393150" target="_blank" class="footer-link" onclick="event.preventDefault(); alert('感谢关注哔哩哔哩'); window.open('https://space.bilibili.com/646393150', '_blank');">哔哩哔哩</a>
+                    <img src="/xtdsbilibili.png" class="bili-preview-img" alt="哔哩哔哩">
+                </span>
+            </div>
+            <div class="footer-row">
+                <img src="https://www.diskgenius.cn/public/images/logo-diskgenius-150.avif" alt="DiskGenius" class="footer-icon">
+                <a href="https://www.diskgenius.cn/?from=xtdsyyds" target="_blank" class="footer-link black">DiskGenius</a>
+                </div>
+            <div class="footer-row">
+                <div class="footer-row">
+                <img src="https://www.yiyoujiang.cn/Poster%20girl%20with%20cherry%20blossoms%20in%20the%20wind.ico" alt="依优站" class="footer-icon">
+                <a href="https://www.yiyoujiang.cn/index.html/" target="_blank" class="footer-link">依优站</a>
+            </div>      
+        </div>
+    </div>
+    <div class="ICP-info">
+        <span class="ICP-info-content">
+            <img src="https://icp.gov.moe/images/ico64.png" class="ICP-icon">
+            <a href="https://icp.gov.moe/?keyword=20260981" target="_blank" class="ICP-link">萌ICP备20260981号</a>
+        </span>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const modal = document.getElementById('welcomeModal');
+            const confirmBtn = document.getElementById('confirmBtn');
+            
+            const lastShown = localStorage.getItem('welcomeModalLastShown');
+            const now = Date.now();
+            const oneHour = 60 * 60 * 1000;
+            
+            if (!lastShown || (now - parseInt(lastShown)) > oneHour) {
+                modal.style.display = 'flex';
+                
+                confirmBtn.addEventListener('click', function() {
+                    modal.style.display = 'none';
+                    localStorage.setItem('welcomeModalLastShown', now.toString());
+                });
+            } else {
+                modal.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
